@@ -1,0 +1,16 @@
+import unittest
+from src.main.java.com.alibaba.raft.statemachine.StateMachine import StateMachine
+from src.main.java.com.alibaba.raft.protocol.ProposalRequest import ProposalRequest
+
+class TestStateMachine(unittest.TestCase):
+
+def setUp(self):
+    self.state_machine = StateMachine()
+
+def test_process_request(self):
+    request = ProposalRequest()
+    response = self.state_machine.process_request(request)
+    self.assertIsNotNone(response)
+
+if __name__ == '__main__':
+    unittest.main()
